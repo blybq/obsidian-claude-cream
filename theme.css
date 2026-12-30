@@ -100,10 +100,10 @@
 
     /* Spacing & Layout Alignment Variables */
     --file-line-width: 752px;
-    --p-spacing: 0.75rem;
-    --heading-spacing: 1.5rem;
-    --list-spacing: 0.25rem;
-    --line-height-normal: 1.65;
+    --p-spacing: 0.55rem;
+    --heading-spacing: 1rem;
+    --list-spacing: 0.15rem;
+    --line-height-normal: 1.5;
 
     /* Native List Alignment Variables */
     --list-indent: 2rem;
@@ -335,8 +335,8 @@ body.theme-dark,
 .markdown-source-view.mod-cm6 .cm-sizer,
 .markdown-preview-view .markdown-preview-sizer {
     margin: 0 auto !important;
-    padding-top: 2.25rem !important;
-    padding-bottom: 4.375rem !important;
+    padding-top: 1.5rem !important;
+    padding-bottom: 3rem !important;
     padding-left: 1rem !important;
     padding-right: 1rem !important;
 }
@@ -372,15 +372,20 @@ body.theme-dark,
 /* Margins for Markdown blocks in Editor View (Live Preview) */
 .markdown-source-view.mod-cm6 .cm-line:not(.HyperMD-header):not(.HyperMD-codeblock):not(.HyperMD-list-line):not(.HyperMD-quote) {
     padding-top: 0 !important;
-    padding-bottom: 0.2rem !important;
+    padding-bottom: 0 !important;
     padding-left: 0.5rem !important;
     padding-right: 2rem !important;
 }
 
+/* Compress blank lines in Editor View so empty lines act as clean paragraph gaps */
+.markdown-source-view.mod-cm6 .cm-line:has(> br:only-child) {
+    line-height: 0.9 !important;
+}
+
 /* Lists spacing in Editor View (Live Preview) */
 .markdown-source-view.mod-cm6 .HyperMD-list-line {
-    padding-top: 0.125rem !important;
-    padding-bottom: 0.125rem !important;
+    padding-top: 0.05rem !important;
+    padding-bottom: 0.05rem !important;
 }
 
 /* Lists styling */
@@ -390,7 +395,7 @@ body.theme-dark,
 }
 
 .markdown-rendered li {
-    margin-bottom: 0.25rem !important;
+    margin-bottom: 0.15rem !important;
     padding-left: 0.25rem !important;
 }
 
@@ -413,8 +418,8 @@ body.theme-dark,
     line-height: 1.25 !important;
     letter-spacing: -0.025em !important;
     font-weight: 700 !important;
-    margin-top: 1.75rem !important;
-    margin-bottom: 0.75rem !important;
+    margin-top: 1.15rem !important;
+    margin-bottom: 0.45rem !important;
     padding: 0 2rem 0 0.25rem !important;
 }
 
@@ -424,9 +429,9 @@ body.theme-dark,
     line-height: 1.35 !important;
     letter-spacing: -0.015em !important;
     font-weight: 600 !important;
-    margin-top: 1.85rem !important;
-    margin-bottom: 0.75rem !important;
-    padding: 0 2rem 0.4rem 0.25rem !important;
+    margin-top: 1.15rem !important;
+    margin-bottom: 0.45rem !important;
+    padding: 0 2rem 0.3rem 0.25rem !important;
     border-bottom: 1px solid var(--background-modifier-border) !important;
 }
 
@@ -435,8 +440,8 @@ body.theme-dark,
     font-size: 1.15rem !important;
     line-height: 1.4 !important;
     font-weight: 600 !important;
-    margin-top: 1.35rem !important;
-    margin-bottom: 0.35rem !important;
+    margin-top: 0.9rem !important;
+    margin-bottom: 0.25rem !important;
     padding: 0 2rem 0 0.25rem !important;
 }
 
@@ -445,8 +450,8 @@ body.theme-dark,
     font-size: 1rem !important;
     line-height: 1.4 !important;
     font-weight: 600 !important;
-    margin-top: 1.25rem !important;
-    margin-bottom: 0.25rem !important;
+    margin-top: 0.75rem !important;
+    margin-bottom: 0.2rem !important;
     padding: 0 2rem 0 0.25rem !important;
 }
 
@@ -456,8 +461,8 @@ body.theme-dark,
     font-size: 0.875rem !important;
     line-height: 1.35 !important;
     font-weight: 600 !important;
-    margin-top: 1.25rem !important;
-    margin-bottom: 0.25rem !important;
+    margin-top: 0.75rem !important;
+    margin-bottom: 0.2rem !important;
     padding: 0 2rem 0 0.25rem !important;
 }
 
@@ -466,8 +471,8 @@ body.theme-dark,
     font-size: 1.875rem !important;
     line-height: 1.25 !important;
     letter-spacing: -0.025em !important;
-    padding-top: 1.75rem !important;
-    padding-bottom: 0.75rem !important;
+    padding-top: 1.15rem !important;
+    padding-bottom: 0.45rem !important;
     padding-left: 0.25rem !important;
     padding-right: 2rem !important;
     font-family: var(--font-interface) !important;
@@ -478,8 +483,8 @@ body.theme-dark,
     font-size: 1.375rem !important;
     line-height: 1.35 !important;
     letter-spacing: -0.015em !important;
-    padding-top: 1.85rem !important;
-    padding-bottom: 0.4rem !important;
+    padding-top: 1.15rem !important;
+    padding-bottom: 0.3rem !important;
     padding-left: 0.25rem !important;
     padding-right: 2rem !important;
     font-family: var(--font-interface) !important;
@@ -490,8 +495,8 @@ body.theme-dark,
 .HyperMD-header-3, .cm-header-3 {
     font-size: 1.15rem !important;
     line-height: 1.4 !important;
-    padding-top: 1.35rem !important;
-    padding-bottom: 0.35rem !important;
+    padding-top: 0.9rem !important;
+    padding-bottom: 0.25rem !important;
     padding-left: 0.25rem !important;
     padding-right: 2rem !important;
     font-family: var(--font-interface) !important;
@@ -501,8 +506,8 @@ body.theme-dark,
 .HyperMD-header-4, .cm-header-4 {
     font-size: 1rem !important;
     line-height: 1.4 !important;
-    padding-top: 1.25rem !important;
-    padding-bottom: 0.25rem !important;
+    padding-top: 0.75rem !important;
+    padding-bottom: 0.2rem !important;
     padding-left: 0.25rem !important;
     padding-right: 2rem !important;
     font-family: var(--font-interface) !important;
@@ -513,8 +518,8 @@ body.theme-dark,
 .HyperMD-header-6, .cm-header-6 {
     font-size: 0.875rem !important;
     line-height: 1.35 !important;
-    padding-top: 1.25rem !important;
-    padding-bottom: 0.25rem !important;
+    padding-top: 0.75rem !important;
+    padding-bottom: 0.2rem !important;
     padding-left: 0.25rem !important;
     padding-right: 2rem !important;
     font-family: var(--font-interface) !important;
