@@ -190,7 +190,8 @@
 
     /* Blockquote overrides */
     --blockquote-border-color: rgba(31, 30, 29, 0.12);
-    --blockquote-border-width: 4px;
+    --blockquote-border-thickness: 3.5px;
+    --blockquote-border-width: 3.5px;
     --blockquote-text-color: #3d3d3a;
 }
 
@@ -1017,13 +1018,14 @@ body.theme-dark kbd {
     background-color: transparent !important;
     border-left: 3.5px solid var(--blockquote-border-color) !important;
     margin: 0.35rem 2rem 0.65rem 0.5rem !important;
-    padding: 0.15rem 1.25rem 0.15rem 0.85rem !important;
+    padding: 0.15rem 1.25rem 0.15rem 1rem !important;
     color: var(--blockquote-text-color) !important;
 }
 
 .markdown-rendered blockquote > p {
     padding: 0 !important;
     margin: 0.25rem 0 0 0 !important;
+    text-indent: 0 !important;
 }
 
 .markdown-rendered blockquote > p:first-child {
@@ -1037,13 +1039,12 @@ body.theme-dark kbd {
 }
 
 /* Blockquotes in Editor View (Live Preview) */
-.markdown-source-view.mod-cm6 .HyperMD-quote {
+/* Preserve Obsidian CM6's native padding-inline-start and text-indent for > / indented quotes */
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-quote {
     background-color: transparent !important;
-    border-left: 3.5px solid var(--blockquote-border-color) !important;
-    padding-top: 0.1rem !important;
-    padding-bottom: 0.1rem !important;
-    padding-left: 0.85rem !important;
-    padding-right: 2rem !important;
+    border-left-color: var(--blockquote-border-color) !important;
+    padding-top: 0.15rem !important;
+    padding-bottom: 0.15rem !important;
     color: var(--blockquote-text-color) !important;
 }
 
